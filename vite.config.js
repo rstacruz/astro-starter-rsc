@@ -9,6 +9,7 @@ export default getViteConfig({
     setupFiles: ['./vitest.setup.ts'],
     coverage: {
       enabled: true,
+      reporter: ['text', 'json-summary', 'html'],
       exclude: [
         'dist',
         '.storybook',
