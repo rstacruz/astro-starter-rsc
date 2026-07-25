@@ -9,7 +9,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "test": "vitest",
-    "check": "astro sync && biome ci . && vitest run",
+    "check": "astro check && biome ci . && vitest run",
     "format": "biome check --write ."
   },
   "dependencies": {
