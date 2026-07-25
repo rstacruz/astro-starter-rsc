@@ -9,7 +9,7 @@ export default [
   {
     plugins: {
       'simple-import-sort': simpleImportSort
-    },
+    }
   },
   eslint.configs.recommended,
   ...tseslint.configs.recommended,
